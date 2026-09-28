@@ -1,0 +1,11 @@
+# Tested against Python 3.12 (also compatible with 3.13 and 3.14).
+# If you're on a different Python version and hit an install error,
+# see "Troubleshooting" in README.md before changing anything here --
+# the versions below were specifically chosen for wheel availability
+# across Python 3.10-3.14, not picked arbitrarily.
+
+Django==5.2.8
+Pillow==12.3.0
+djangorestframework==3.18.0
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
