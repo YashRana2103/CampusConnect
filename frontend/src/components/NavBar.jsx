@@ -1,6 +1,7 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import Avatar from './Avatar';
+import Button from './Button';
 import { useAuth } from '../context/useAuth';
 import { getNotifications } from '../api/notifications';
 import { useAlerts } from '../context/useAlerts';
@@ -13,6 +14,7 @@ export default function NavBar() {
   const { showAlert } = useAlerts();
   const { theme, toggleTheme } = useTheme();
   const [unread, setUnread] = useState(0);
+  const [showLogoutConfirm, setShowLogoutConfirm] = useState(false);
 
   const items = [
     { path: '/', label: 'Home', icon: '⌂' },
@@ -32,7 +34,8 @@ export default function NavBar() {
       </Link>
     ));
 
-  function handleLogout() {
+  function confirmLogout() {
+    setShowLogoutConfirm(false);
     logout();
     showAlert('You have been logged out.', 'info');
     navigate('/login');
@@ -40,6 +43,16 @@ export default function NavBar() {
 
   const fullName = user ? `${user.first_name || ''} ${user.last_name || ''}`.trim() || user.username : '';
   const firstName = user ? user.first_name || user.username : '';
+
+  useEffect(() => {
+    function handleKeyDown(e) {
+      if (e.key === 'Escape' && showLogoutConfirm) {
+        setShowLogoutConfirm(false);
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [showLogoutConfirm]);
 
   useEffect(() => {
     if (!user) {
@@ -102,13 +115,55 @@ export default function NavBar() {
               <Avatar name={fullName} src={user?.avatar} size="sm" />
               <span>{firstName}</span>
             </Link>
-            <button className="icon-button logout-button" onClick={handleLogout} aria-label="Log out" title="Log out">
+            <button
+              className="icon-button logout-button"
+              onClick={() => setShowLogoutConfirm(true)}
+              aria-label="Log out"
+              title="Log out"
+            >
               ⏻
             </button>
           </div>
         </div>
       </header>
       <nav className="mobile-nav">{links()}</nav>
+
+      {/* Logout Confirmation Dialog */}
+      {showLogoutConfirm && (
+        <div className="modal-overlay" onClick={() => setShowLogoutConfirm(false)}>
+          <div
+            className="modal-card logout-modal-card"
+            onClick={(e) => e.stopPropagation()}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="logout-dialog-title"
+          >
+            <div className="logout-modal-icon-wrap" aria-hidden="true">
+              <span className="logout-modal-icon">⏻</span>
+            </div>
+            <h3 id="logout-dialog-title">Log out of CampusConnect?</h3>
+            <p>
+              Are you sure you want to log out{firstName ? `, ${firstName}` : ''}? You will need your Indus University credentials to log back in.
+            </p>
+            <div className="modal-actions">
+              <Button
+                type="button"
+                variant="outline"
+                onClick={() => setShowLogoutConfirm(false)}
+              >
+                Cancel
+              </Button>
+              <Button
+                type="button"
+                variant="danger"
+                onClick={confirmLogout}
+              >
+                Yes, Log out
+              </Button>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 }

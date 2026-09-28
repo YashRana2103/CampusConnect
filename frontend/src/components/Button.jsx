@@ -6,9 +6,10 @@ export default function Button({ children, variant = 'primary', className = '', 
     completion: 'completion',
     outline: 'outline',
     ghost: 'outline',
+    danger: 'danger',
   };
   return (
-    <button className={`${base} ${variants[variant]} ${className}`} {...props}>
+    <button className={`${base} ${variants[variant] || 'primary'} ${className}`} {...props}>
       {children}
     </button>
   );
