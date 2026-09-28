@@ -5,7 +5,12 @@ export function getMyProfile() {
 }
 
 export function updateMyProfile(fields) {
-  return apiRequest('/profile/me/', { method: 'PATCH', body: fields });
+  const isFormData = typeof FormData !== 'undefined' && fields instanceof FormData;
+  return apiRequest('/profile/me/', {
+    method: 'PATCH',
+    body: fields,
+    isFormData,
+  });
 }
 
 export function getPublicProfile(id) {

@@ -16,8 +16,9 @@ function statusLabel(status) {
 function RequestCard({ request, direction, onSchedule, onDecline, busy }) {
   const person = direction === 'received' ? request.learner_username : request.mentor_username;
   const profileId = direction === 'received' ? request.learner : request.mentor;
+  const avatarUrl = direction === 'received' ? request.learner_avatar : request.mentor_avatar;
   return <article className="request-card">
-    <Avatar name={person} />
+    <Avatar name={person} src={avatarUrl} />
     <div className="list-copy">
       <Link to={`/profile/${profileId}`}><strong>{person} {direction === 'received' ? `wants to learn ${request.skill_name}` : `can help with ${request.skill_name}`}</strong></Link>
       <p>{request.message}</p>

@@ -39,6 +39,7 @@ class ConversationsView(APIView):
                     'username': other.username,
                     'first_name': other.first_name,
                     'last_name': other.last_name,
+                    'avatar': other.avatar.url if other.avatar else None,
                     'last_message': message.body,
                     'last_message_at': message.created_at,
                     'unread_count': 0,

@@ -51,6 +51,16 @@ class MyProfileSerializer(serializers.ModelSerializer):
             'department', 'academic_year', 'bio', 'avatar', 'skills',
         ]
         read_only_fields = ['id', 'username', 'email']
+        extra_kwargs = {'avatar': {'required': False, 'allow_null': True}}
+
+    def to_internal_value(self, data):
+        if hasattr(data, 'get') and data.get('avatar') in ('', 'null', 'undefined'):
+            if hasattr(data, '_mutable'):
+                data = data.copy()
+            elif isinstance(data, dict):
+                data = dict(data)
+            data['avatar'] = None
+        return super().to_internal_value(data)
 
     def validate_academic_year(self, value):
         if value is not None and not 1 <= value <= 4:

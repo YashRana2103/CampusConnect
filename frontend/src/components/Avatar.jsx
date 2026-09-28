@@ -1,4 +1,5 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
+import { getMediaUrl } from '../api/client';
 
 // Palette of deterministic rich gradient pairs
 const GRADIENTS = [
@@ -33,7 +34,8 @@ function hashString(str) {
   return Math.abs(hash);
 }
 
-export default function Avatar({ name, size = 'md', className = '', showOnline = false }) {
+export default function Avatar({ name, src, size = 'md', className = '', showOnline = false }) {
+  const [imgError, setImgError] = useState(false);
   const initials = useMemo(() => getInitials(name), [name]);
 
   const background = useMemo(() => {
@@ -51,6 +53,7 @@ export default function Avatar({ name, size = 'md', className = '', showOnline =
   };
 
   const sizeClass = sizes[size] || sizes.md;
+  const resolvedSrc = src && !imgError ? getMediaUrl(src) : null;
 
   return (
     <div
@@ -58,11 +61,20 @@ export default function Avatar({ name, size = 'md', className = '', showOnline =
       style={{ position: 'relative', display: 'inline-flex' }}
     >
       <div
-        className={`avatar ${sizeClass}`}
-        style={{ background }}
+        className={`avatar ${sizeClass} ${resolvedSrc ? 'has-image' : ''}`}
+        style={{ background: resolvedSrc ? 'var(--bg-muted)' : background }}
         aria-label={name || 'User Avatar'}
       >
-        <span className="avatar-text">{initials}</span>
+        {resolvedSrc ? (
+          <img
+            src={resolvedSrc}
+            alt={name || 'Avatar'}
+            className="avatar-img"
+            onError={() => setImgError(true)}
+          />
+        ) : (
+          <span className="avatar-text">{initials}</span>
+        )}
       </div>
       {showOnline && <span className="avatar-status-dot" title="Online" />}
     </div>

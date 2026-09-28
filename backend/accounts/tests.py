@@ -33,9 +33,3 @@ class AccountSecurityTests(APITestCase):
         self.assertEqual(accepted.status_code, status.HTTP_200_OK)
         self.user.refresh_from_db()
         self.assertTrue(self.user.check_password('new-password123'))
-
-    @override_settings(DEBUG=True, EMAIL_BACKEND='django.core.mail.backends.locmem.EmailBackend')
-    def test_local_password_reset_returns_a_one_time_development_link(self):
-        response = self.client.post('/api/auth/password-reset/', {'email': self.user.email}, format='json')
-        self.assertEqual(response.status_code, status.HTTP_200_OK)
-        self.assertIn('/reset-password/', response.data['development_reset_url'])

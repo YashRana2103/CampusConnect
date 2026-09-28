@@ -156,7 +156,7 @@ export default function SendRequestPage() {
         </form>
         <aside className="page-card mentor-summary">
           <div className="summary-title">You are connecting with</div>
-          <Avatar name={fullName} size="lg" showOnline={true} />
+          <Avatar name={fullName} src={mentor.avatar} size="lg" showOnline={true} />
           <div className="summary-name">{fullName}</div>
           <div className="summary-meta">
             {mentor.department || 'No department set'}

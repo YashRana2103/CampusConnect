@@ -307,23 +307,20 @@ npm install
 
 ✅ User registration with college email restriction
 ✅ JWT authentication with auto token refresh
-✅ Profile management (view and edit)
-✅ Skills management (add/remove with guards)
-✅ Mentor discovery with search and filters
+✅ Profile management & Custom Avatar Uploads
+✅ Skills management (add/remove with session-safety guards)
+✅ Mentor discovery with search and multi-criteria filters
 ✅ Learning requests (send/accept/reject)
-✅ Session scheduling and completion
-✅ Ratings for completed sessions
-✅ Dark mode (fully working)
+✅ Session scheduling, completion, and cancellation
+✅ Session Photos & Proof of Work Gallery (learner & mentor uploads)
+✅ Mentor Highlights & Showcase on public profiles
+✅ In-app messaging and real-time conversation threads
+✅ Ratings and peer feedback system for completed sessions
+✅ In-app Notification center with badge indicators
+✅ Dark mode (fully responsive theme engine)
 ✅ Responsive mobile design
-✅ User reporting system
-✅ Toast notifications
-
-## 🚧 What's Not Yet Implemented
-
-- [ ] Skills discovery in backend API
-- [ ] Ratings system in backend API
-- [ ] Notifications in backend API
-- [ ] Messaging in backend API
+✅ User reporting & moderation system
+✅ Toast notification alerts
 
 ## 📄 License
 

@@ -17,6 +17,21 @@ export function clearTokens() {
   localStorage.removeItem(REFRESH_KEY);
 }
 
+export function getMediaUrl(url) {
+  if (!url || typeof url !== 'string') return '';
+  if (
+    url.startsWith('http://') ||
+    url.startsWith('https://') ||
+    url.startsWith('blob:') ||
+    url.startsWith('data:')
+  ) {
+    return url;
+  }
+  const serverOrigin = API_BASE_URL.replace(/\/api\/?$/, '');
+  const cleanPath = url.startsWith('/') ? url : `/${url}`;
+  return `${serverOrigin}${cleanPath}`;
+}
+
 async function refreshAccessToken() {
   const refresh = localStorage.getItem(REFRESH_KEY);
   if (!refresh) return null;

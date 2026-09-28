@@ -152,7 +152,7 @@ export default function DiscoverPage() {
             return (
               <Link className="directory-card" key={mentor.id} to={`/profile/${mentor.id}`}>
                 <div className="directory-card-top">
-                  <Avatar name={fullName} size="lg" showOnline={true} />
+                  <Avatar name={fullName} src={mentor.avatar} size="lg" showOnline={true} />
                   <div className="directory-card-head">
                     <strong className="directory-name">{fullName}</strong>
                     <small className="directory-meta">

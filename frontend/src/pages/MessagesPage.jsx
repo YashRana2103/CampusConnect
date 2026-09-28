@@ -169,7 +169,7 @@ export default function MessagesPage() {
                     className={`conversation-row ${isSelected ? 'selected' : ''}`}
                     onClick={() => navigate(`/messages/${conversation.user_id}`)}
                   >
-                    <Avatar name={convName} size="md" showOnline={true} />
+                    <Avatar name={convName} src={conversation.avatar} size="md" showOnline={true} />
                     <div className="conversation-content">
                       <div className="conversation-row-top">
                         <strong className="conversation-name">{convName}</strong>
@@ -216,7 +216,7 @@ export default function MessagesPage() {
               {/* Header with Avatar and User Profile Details */}
               <header className="chat-header">
                 <div className="chat-header-left">
-                  <Avatar name={activePersonName} size="lg" showOnline={true} />
+                  <Avatar name={activePersonName} src={person.avatar} size="lg" showOnline={true} />
                   <div className="chat-header-info">
                     <div className="chat-header-name-row">
                       <strong className="chat-recipient-name">{activePersonName}</strong>
@@ -273,7 +273,7 @@ export default function MessagesPage() {
               <div className="chat-messages">
                 {messages.length === 0 ? (
                   <div className="chat-thread-starter">
-                    <Avatar name={activePersonName} size="xl" />
+                    <Avatar name={activePersonName} src={person.avatar} size="xl" />
                     <h4>This is the start of your message history with {activePersonName}</h4>
                     <p>Ask about their skills, prepare for upcoming assignments, or arrange study hours.</p>
                   </div>
@@ -281,13 +281,14 @@ export default function MessagesPage() {
                   messages.map((message) => {
                     const isMine = message.sender_id === user?.id;
                     const senderName = isMine ? getFullName(user) : activePersonName;
+                    const senderAvatar = isMine ? user?.avatar : person.avatar;
                     return (
                       <div
                         key={message.id}
                         className={`message-group ${isMine ? 'mine' : 'theirs'}`}
                       >
                         {!isMine && (
-                          <Avatar name={senderName} size="xs" className="message-avatar" />
+                          <Avatar name={senderName} src={senderAvatar} size="xs" className="message-avatar" />
                         )}
                         <div className="message-content-wrapper">
                           <div className={`message-bubble ${isMine ? 'mine' : ''}`}>

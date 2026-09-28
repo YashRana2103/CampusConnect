@@ -185,7 +185,7 @@ export default function HomePage() {
               const teaches = mentor.skills.filter((skill) => skill.type === 'CAN_TEACH');
               return (
                 <Link key={mentor.id} className="peer-preview" to={`/profile/${mentor.id}`}>
-                  <Avatar name={fullName} size="md" showOnline={true} />
+                  <Avatar name={fullName} src={mentor.avatar} size="md" showOnline={true} />
                   <div className="peer-preview-info">
                     <strong>{fullName}</strong>
                     <small>

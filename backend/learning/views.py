@@ -1,16 +1,18 @@
 from django.db.models import Q
 from rest_framework import generics, permissions, status
 from rest_framework.exceptions import NotFound, PermissionDenied, ValidationError
+from rest_framework.parsers import FormParser, MultiPartParser
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from notifications.models import Notification
 from notifications.utils import notify
 
-from .models import LearningRequest, Session
+from .models import LearningRequest, Session, SessionImage
 from .serializers import (
     AcceptRequestSerializer, CreateLearningRequestSerializer,
-    LearningRequestSerializer, SessionSerializer,
+    CreateSessionImageSerializer, HighlightImageSerializer,
+    LearningRequestSerializer, SessionImageSerializer, SessionSerializer,
 )
 
 
@@ -167,3 +169,77 @@ class CancelSessionView(_SessionActionView):
             f"{request.user.username} cancelled the {session.request.skill.name} session scheduled for {session.scheduled_date}."
         )
         return Response(SessionSerializer(session).data)
+
+
+class SessionImageListCreateView(APIView):
+    """
+    GET /api/sessions/<session_id>/images/ -- list photos for a session (learner or mentor).
+    POST /api/sessions/<session_id>/images/ -- upload photo with optional caption.
+    """
+    permission_classes = [permissions.IsAuthenticated]
+    parser_classes = (MultiPartParser, FormParser)
+
+    def get_session(self, session_id, user):
+        try:
+            session = Session.objects.select_related('request__learner', 'request__mentor').get(pk=session_id)
+        except Session.DoesNotExist:
+            raise NotFound("Session not found.")
+        if user not in (session.request.learner, session.request.mentor):
+            raise PermissionDenied("You are not a participant in this session.")
+        return session
+
+    def get(self, request, session_id):
+        session = self.get_session(session_id, request.user)
+        images = session.images.all()
+        return Response(SessionImageSerializer(images, many=True, context={'request': request}).data)
+
+    def post(self, request, session_id):
+        session = self.get_session(session_id, request.user)
+        serializer = CreateSessionImageSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        img = SessionImage.objects.create(
+            session=session,
+            uploaded_by=request.user,
+            **serializer.validated_data
+        )
+        other_party = (
+            session.request.mentor if request.user == session.request.learner else session.request.learner
+        )
+        notify(
+            other_party, Notification.Type.SESSION_COMPLETED,
+            f"{request.user.username} uploaded a session photo for {session.request.skill.name}."
+        )
+        return Response(SessionImageSerializer(img, context={'request': request}).data, status=status.HTTP_201_CREATED)
+
+
+class SessionImageDeleteView(APIView):
+    """
+    DELETE /api/sessions/images/<pk>/ -- delete an uploaded session photo.
+    Allowed for the uploader or the session mentor.
+    """
+    permission_classes = [permissions.IsAuthenticated]
+
+    def delete(self, request, pk):
+        try:
+            image = SessionImage.objects.select_related('session__request__mentor').get(pk=pk)
+        except SessionImage.DoesNotExist:
+            raise NotFound("Session image not found.")
+        if request.user.id not in (image.uploaded_by_id, image.session.request.mentor_id):
+            raise PermissionDenied("You do not have permission to delete this photo.")
+        image.delete()
+        return Response({'detail': 'Photo deleted successfully.'}, status=status.HTTP_204_NO_CONTENT)
+
+
+class MentorHighlightsView(APIView):
+    """
+    GET /api/mentors/<user_id>/highlights/ -- public session photo gallery for mentor profile.
+    Returns proof-of-work photos from sessions taught by this mentor.
+    """
+    permission_classes = [permissions.IsAuthenticated]
+
+    def get(self, request, user_id):
+        images = SessionImage.objects.filter(
+            session__request__mentor_id=user_id,
+            session__status=Session.Status.COMPLETED
+        ).select_related('session__request__skill', 'session__request__mentor', 'session__request__learner').order_by('-created_at')
+        return Response(HighlightImageSerializer(images, many=True).data)

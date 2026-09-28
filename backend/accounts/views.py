@@ -1,5 +1,6 @@
 from django.contrib.auth import password_validation
 from rest_framework import generics, permissions, status
+from rest_framework.parsers import FormParser, JSONParser, MultiPartParser
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -19,6 +20,7 @@ class MyProfileView(generics.RetrieveUpdateAPIView):
     """GET/PATCH /api/profile/me/ -- the logged-in user's own profile."""
     serializer_class = MyProfileSerializer
     permission_classes = [permissions.IsAuthenticated]
+    parser_classes = (MultiPartParser, FormParser, JSONParser)
 
     def get_object(self):
         return self.request.user

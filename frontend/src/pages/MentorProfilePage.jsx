@@ -5,6 +5,8 @@ import Button from '../components/Button';
 import RatingStars from '../components/RatingStars';
 import SkillTag from '../components/SkillTag';
 import { getPublicProfile } from '../api/profile';
+import { getMentorHighlights } from '../api/sessions';
+import { getMediaUrl } from '../api/client';
 
 function getFullName(userObj) {
   if (!userObj) return '';
@@ -14,19 +16,34 @@ function getFullName(userObj) {
   return combined || userObj.username || 'Peer';
 }
 
+function formatDate(isoString) {
+  if (!isoString) return '';
+  const d = new Date(isoString);
+  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+}
+
 export default function MentorProfilePage() {
   const { id } = useParams();
   const navigate = useNavigate();
   const [mentor, setMentor] = useState(null);
+  const [highlights, setHighlights] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+  const [lightboxImage, setLightboxImage] = useState(null);
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
-        const data = await getPublicProfile(id);
-        if (!cancelled) setMentor(data);
+        setLoading(true);
+        const [profileData, highlightsData] = await Promise.all([
+          getPublicProfile(id),
+          getMentorHighlights(id).catch(() => []),
+        ]);
+        if (!cancelled) {
+          setMentor(profileData);
+          setHighlights(highlightsData || []);
+        }
       } catch (err) {
         if (!cancelled) setError(err.message);
       } finally {
@@ -72,7 +89,7 @@ export default function MentorProfilePage() {
       </Link>
       <div className="page-card">
         <div className="profile-hero">
-          <Avatar name={fullName} size="xl" showOnline={true} />
+          <Avatar name={fullName} src={mentor.avatar} size="xl" showOnline={true} />
           <div className="profile-hero-copy">
             <div className="eyebrow">Campus Mentor · Available for 1-on-1 Sessions</div>
             <h1>{fullName}</h1>
@@ -127,6 +144,64 @@ export default function MentorProfilePage() {
         </div>
       </div>
 
+      {/* Session Highlights & Proof of Work Gallery */}
+      <section className="page-card session-highlights-section" style={{ marginTop: 20 }}>
+        <div className="section-head">
+          <div>
+            <h2>📸 Session Highlights & Proof of Work</h2>
+            <p className="highlights-subtitle">
+              Authentic photos uploaded by {mentor.first_name || mentor.username} and learners from completed study sessions.
+            </p>
+          </div>
+          <span className="eyebrow">{highlights.length} photo{highlights.length === 1 ? '' : 's'}</span>
+        </div>
+
+        {highlights.length === 0 ? (
+          <div className="empty-state highlights-empty">
+            <span className="empty-state-icon">📷</span>
+            <p>No session photos shared yet.</p>
+            <small>Once mentoring sessions are completed, photos and code walkthroughs shared by participants will be showcased here.</small>
+          </div>
+        ) : (
+          <div className="highlights-gallery-grid">
+            {highlights.map((item) => (
+              <div
+                key={item.id}
+                className="highlight-card"
+                onClick={() => setLightboxImage(item)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => e.key === 'Enter' && setLightboxImage(item)}
+              >
+                <div className="highlight-image-wrap">
+                  <img
+                    src={getMediaUrl(item.image)}
+                    alt={item.caption || `${item.skill_name} session`}
+                    className="highlight-img"
+                    loading="lazy"
+                  />
+                  <span className="highlight-skill-badge">{item.skill_name}</span>
+                </div>
+                <div className="highlight-card-body">
+                  <div className="highlight-meta-row">
+                    <span className="highlight-partner">
+                      with <strong>{item.learner_username}</strong>
+                    </span>
+                    <span className="highlight-date">{formatDate(item.created_at)}</span>
+                  </div>
+                  {item.caption ? (
+                    <p className="highlight-caption">{item.caption}</p>
+                  ) : (
+                    <p className="highlight-caption muted-copy">Session walkthrough & peer learning</p>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
+
+      {/* Ratings and Feedback */}
       <div className="page-card" style={{ marginTop: 20 }}>
         <div className="section-head">
           <h2>Peer Feedback & Ratings</h2>
@@ -142,6 +217,40 @@ export default function MentorProfilePage() {
           </div>
         ))}
       </div>
+
+      {/* Lightbox Modal */}
+      {lightboxImage && (
+        <div className="lightbox-overlay" onClick={() => setLightboxImage(null)}>
+          <div className="lightbox-dialog" onClick={(e) => e.stopPropagation()}>
+            <button
+              className="lightbox-close"
+              onClick={() => setLightboxImage(null)}
+              aria-label="Close photo preview"
+            >
+              ✕
+            </button>
+            <div className="lightbox-image-container">
+              <img
+                src={getMediaUrl(lightboxImage.image)}
+                alt={lightboxImage.caption || 'Session Highlight'}
+                className="lightbox-full-img"
+              />
+            </div>
+            <div className="lightbox-footer">
+              <div className="lightbox-info">
+                <span className="lightbox-badge">{lightboxImage.skill_name}</span>
+                <span className="lightbox-session-date">{formatDate(lightboxImage.created_at)}</span>
+              </div>
+              <p className="lightbox-caption">
+                {lightboxImage.caption || 'Peer tutoring session'}
+              </p>
+              <div className="lightbox-author-meta">
+                <span>Learner: <strong>{lightboxImage.learner_username}</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

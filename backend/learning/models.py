@@ -48,3 +48,19 @@ class Session(models.Model):
 
     def __str__(self):
         return f"Session: {self.request} on {self.scheduled_date}"
+
+
+class SessionImage(models.Model):
+    """Photos/proof-of-work uploaded by either mentor or learner for a session.
+    Shown on the session card and on the mentor's public profile highlights showcase."""
+    session = models.ForeignKey(Session, related_name="images", on_delete=models.CASCADE)
+    uploaded_by = models.ForeignKey(settings.AUTH_USER_MODEL, related_name="session_images", on_delete=models.CASCADE)
+    image = models.ImageField(upload_to="session_photos/")
+    caption = models.CharField(max_length=255, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ['-created_at']
+
+    def __str__(self):
+        return f"Image by {self.uploaded_by} for Session #{self.session_id}"
