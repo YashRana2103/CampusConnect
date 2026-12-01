@@ -101,8 +101,15 @@ WSGI_APPLICATION = "campusconnect.wsgi.application"
 
 DATABASES = {
     "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
+        "ENGINE": "mssql",
+        "NAME": "CampusConnect",
+        "USER": "sa",
+        "PASSWORD": "CampusConnect123!",
+        "HOST": r"(localdb)\MSSQLLocalDB",
+        "OPTIONS": {
+            "driver": "ODBC Driver 17 for SQL Server",
+            "trust_server_certificate": "yes",
+        },
     }
 }
 

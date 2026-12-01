@@ -1,0 +1,1854 @@
+[
+  {
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+      "action_time": "2026-08-30T04:39:38.657Z",
+      "user": 1,
+      "content_type": 6,
+      "object_id": "3",
+      "object_repr": "yashh.021",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+      "action_time": "2026-09-09T09:24:06.596Z",
+      "user": 1,
+      "content_type": 6,
+      "object_id": "5",
+      "object_repr": "Rahul Sharma",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "0754m26fr8n1bzdhszq7djbo1wzyd8u2",
+    "fields": {
+      "session_data": ".eJxVjEEOwiAQAP-yZ0Pawha2R---gSwLSNWUpLQn499Nkx70OjOZN3jet-L3llY_R5igh8svCyzPtBwiPni5VyV12dY5qCNRp23qVmN6Xc_2b1C4FZhgIERMwSWjKQwuZOzQZR6Nk47FJEPCfbajtlkiEgdCMaSzFRIRNPD5AuTqOFM:1x4EWV:L5UsdaZMeXx-GsN4m1reFaEwKAXIihfTjPPXwc8P__o",
+      "expire_date": "2026-09-23T09:23:19.837Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "dacn13sd5e1281bcaeouc1loe9rvncaj",
+    "fields": {
+      "session_data": ".eJxVjEEOwiAQAP-yZ0Pawha2R---gSwLSNWUpLQn499Nkx70OjOZN3jet-L3llY_R5igh8svCyzPtBwiPni5VyV12dY5qCNRp23qVmN6Xc_2b1C4FZhgIERMwSWjKQwuZOzQZR6Nk47FJEPCfbajtlkiEgdCMaSzFRIRNPD5AuTqOFM:1x7vmG:0c_OcKn4wn-tlentAt7wWbrLRpcbkjHlrFtwf_IKVLE",
+      "expire_date": "2026-10-03T14:10:52.914Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "ox5psg9fnkdt75ju6uw1wrzil4vgf181",
+    "fields": {
+      "session_data": ".eJxVjEEOwiAQAP-yZ0Pawha2R---gSwLSNWUpLQn499Nkx70OjOZN3jet-L3llY_R5igh8svCyzPtBwiPni5VyV12dY5qCNRp23qVmN6Xc_2b1C4FZhgIERMwSWjKQwuZOzQZR6Nk47FJEPCfbajtlkiEgdCMaSzFRIRNPD5AuTqOFM:1x7vpB:HZ7cZJxtN2KoKYyUvqL9Kawm71DgmKQYjhnHFcB7FTw",
+      "expire_date": "2026-10-03T14:13:53.142Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "wyj9btfx1r8em1xvzaeh6sa5anjssdrp",
+    "fields": {
+      "session_data": ".eJxVjEEOwiAQAP-yZ0Pawha2R---gSwLSNWUpLQn499Nkx70OjOZN3jet-L3llY_R5igh8svCyzPtBwiPni5VyV12dY5qCNRp23qVmN6Xc_2b1C4FZhgIERMwSWjKQwuZOzQZR6Nk47FJEPCfbajtlkiEgdCMaSzFRIRNPD5AuTqOFM:1x0XKF:88lUjDs9bmMZYkDvGLgCX5IXzODB4gx5QjLr7s9PTwI",
+      "expire_date": "2026-09-13T04:39:23.104Z"
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$cPyHHPNCf0j1jj2j9tL6mb$sDRwggJtUZVdLhWZCaAccoYkq/k5w9pYaz/KPjwX6YU=",
+      "last_login": "2026-09-19T14:13:53.136Z",
+      "is_superuser": true,
+      "username": "ccadmin1",
+      "first_name": "",
+      "last_name": "",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-08-30T04:13:38.019Z",
+      "email": "ccadmin1@gmail.com",
+      "department": "",
+      "academic_year": null,
+      "bio": "",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$K8166TWyVn0pNHroyAVDlf$g9bnWMWl/xhHQNUwOqOMc/bQEKApNlbkW4f/nVuCXcw=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "rahul",
+      "first_name": "Rahul",
+      "last_name": "Sharma",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-08-30T04:30:05.980Z",
+      "email": "rahulsharma.24.cse@iite.indusuni.ac.in",
+      "department": "CSE",
+      "academic_year": 3,
+      "bio": "",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 4,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$cL8apWl7TOT6lhUoiQDstg$dSZe6OpEceGk0taks5XfijfCJwCIDcwzGi7h+D2VZpk=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "yashh.021",
+      "first_name": "Yash",
+      "last_name": "Rana",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-08-30T04:40:02.537Z",
+      "email": "yashrana.24.cse@iite.indusuni.ac.in",
+      "department": "CSE",
+      "academic_year": 3,
+      "bio": "Love to workout.",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 5,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$TQbikb8wXZT0g0H9Ns8Kmz$3IEX4+RlICnO6h/DK/uBiKFYQfdz4I6jW9vanWLe9nM=",
+      "last_login": null,
+      "is_superuser": true,
+      "username": "ccadmin2",
+      "first_name": "",
+      "last_name": "",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-09-19T14:10:02.845Z",
+      "email": "ccadmin2@gmail.com",
+      "department": "",
+      "academic_year": null,
+      "bio": "",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 6,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$ycuNHQjeZaxQ7aE3U8VS1T$6fN5WLTCXAy+c15PNy8Fa7bH7mUkb2a2Do43uRHCUU0=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "jenny",
+      "first_name": "jenny",
+      "last_name": "khatri",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-26T06:24:40.848Z",
+      "email": "jenny.24.cse@iite.indusuni.ac.in",
+      "department": "",
+      "academic_year": null,
+      "bio": "",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 7,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$e2HIAYAlOXtz0hf1rbDJI0$7cAR1TT4zD8Ed2GZNZFeQ7dYR/7gVQrcw7ZLSc7Apes=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "yash.rana",
+      "first_name": "Yash",
+      "last_name": "Rana",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-28T10:48:47.582Z",
+      "email": "yash.rana@iite.indusuni.ac.in",
+      "department": "Computer Science & Engineering",
+      "academic_year": 4,
+      "bio": "Final-year CSE student passionate about Full-Stack Web Development, System Design, and Python Django. Love peer tutoring and breaking down complex algorithms into simple visual concepts.",
+      "avatar": "avatars/yash.rana_avatar.jpg",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 8,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$CmaBzfCY29hIGjovPFpzoK$0O3TIQ6Vc588t56J+neli5yM8ZF4pFd2uLWBaXEX7Ww=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "aarav.patel",
+      "first_name": "Aarav",
+      "last_name": "Patel",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-28T10:48:48.229Z",
+      "email": "aarav.patel@iite.indusuni.ac.in",
+      "department": "Information Technology",
+      "academic_year": 3,
+      "bio": "Competitive programmer and backend enthusiast. 5-star on CodeChef. Happy to help with Graph Algorithms, Dynamic Programming, and C++ STL.",
+      "avatar": "avatars/aarav.patel_avatar.jpg",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 9,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$Vav14iP72vyt46v2BTtq3F$r1B64BecOxFf3nAuJONu8m9743vpwZn0TQ3J99YT5D0=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "priya.sharma",
+      "first_name": "Priya",
+      "last_name": "Sharma",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-28T10:48:48.509Z",
+      "email": "priya.sharma@iite.indusuni.ac.in",
+      "department": "AI & Data Science",
+      "academic_year": 3,
+      "bio": "AI/ML researcher and data science nerd. Experienced with PyTorch, Pandas, Computer Vision, and Linear Algebra. Let's conquer machine learning together!",
+      "avatar": "avatars/priya.sharma_avatar.jpg",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 10,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$UXM6awXzWn1GML0d7bPEiL$Uq+nfq+hNojn/LiHn9GBfEdD5+81i0UskUC4izvbsvM=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "rohan.mehta",
+      "first_name": "Rohan",
+      "last_name": "Mehta",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-28T10:48:48.779Z",
+      "email": "rohan.mehta@iite.indusuni.ac.in",
+      "department": "Electronics & Communication",
+      "academic_year": 2,
+      "bio": "Embedded systems and IoT hobbyist. Currently learning web development and microcontrollers (ESP32 / Arduino). Always excited to collaborate on hardware-software projects.",
+      "avatar": "avatars/rohan.mehta_avatar.jpg",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 11,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$NgblguBucc0ChuI6pK55yX$pXHFLOVrIbxu0hw2kj66Km48XjmEHI6e6hNIVFdRsDE=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "ananya.verma",
+      "first_name": "Ananya",
+      "last_name": "Verma",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-28T10:48:49.078Z",
+      "email": "ananya.verma@iite.indusuni.ac.in",
+      "department": "Computer Science & Engineering",
+      "academic_year": 3,
+      "bio": "UI/UX Designer and Frontend developer. I obsess over Figma wireframes, accessibility, Tailwind CSS, and user research. Happy to review design portfolios and critique mockups.",
+      "avatar": "avatars/ananya.verma_avatar.jpg",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 12,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$GAe4X19kQWT0PLu3j6ox4T$OHyjCLF144DCbXGJuRySU5xyIp+F71ouC41CSGHkNr0=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "dev.joshi",
+      "first_name": "Dev",
+      "last_name": "Joshi",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-28T10:48:49.364Z",
+      "email": "dev.joshi@iite.indusuni.ac.in",
+      "department": "Cyber Security",
+      "academic_year": 4,
+      "bio": "Cybersecurity enthusiast, CTF player, and Linux power user. Familiar with Web App Pentesting, Network Security, and Cryptography.",
+      "avatar": "avatars/dev.joshi_avatar.jpg",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 13,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$nltq031wVEFt645nuttBwv$sYrVjd9qQJUMntHWbxm3nSjquHTPtYlDgmv6WDn8X5k=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "sneha.desai",
+      "first_name": "Sneha",
+      "last_name": "Desai",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-09-28T10:48:49.651Z",
+      "email": "sneha.desai@iite.indusuni.ac.in",
+      "department": "Mechanical Engineering",
+      "academic_year": 2,
+      "bio": "Robotics and CAD enthusiast transitioning into software automation and robotics algorithms (ROS, Python).",
+      "avatar": "avatars/sneha.desai_avatar.jpg",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  { "model": "skills.skill", "pk": 1, "fields": { "name": "React" } },
+  { "model": "skills.skill", "pk": 2, "fields": { "name": "Workout" } },
+  { "model": "skills.skill", "pk": 3, "fields": { "name": "Dance" } },
+  { "model": "skills.skill", "pk": 4, "fields": { "name": "Python" } },
+  {
+    "model": "skills.skill",
+    "pk": 5,
+    "fields": { "name": "Calisthenics basic" }
+  },
+  { "model": "skills.skill", "pk": 6, "fields": { "name": "React.js" } },
+  {
+    "model": "skills.skill",
+    "pk": 7,
+    "fields": { "name": "Django & REST APIs" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 8,
+    "fields": { "name": "Data Structures & Algorithms" }
+  },
+  { "model": "skills.skill", "pk": 9, "fields": { "name": "C++ & STL" } },
+  {
+    "model": "skills.skill",
+    "pk": 10,
+    "fields": { "name": "Dynamic Programming" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 11,
+    "fields": { "name": "Machine Learning" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 12,
+    "fields": { "name": "Deep Learning & PyTorch" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 13,
+    "fields": { "name": "UI/UX Design & Figma" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 14,
+    "fields": { "name": "Linux & Bash Scripting" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 15,
+    "fields": { "name": "Web Security Basics" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 16,
+    "fields": { "name": "Digital Electronics & IoT" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 17,
+    "fields": { "name": "Database Systems & SQL" }
+  },
+  {
+    "model": "skills.skill",
+    "pk": 18,
+    "fields": { "name": "Computer Networks" }
+  },
+  { "model": "skills.skill", "pk": 19, "fields": { "name": "Git & GitHub" } },
+  {
+    "model": "skills.skill",
+    "pk": 20,
+    "fields": { "name": "CAD & 3D Modeling" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 2,
+    "fields": {
+      "user": 4,
+      "skill": 2,
+      "type": "CAN_TEACH",
+      "level": "INTERMEDIATE"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 4,
+    "fields": { "user": 4, "skill": 3, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 8,
+    "fields": {
+      "user": 6,
+      "skill": 3,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 9,
+    "fields": {
+      "user": 2,
+      "skill": 5,
+      "type": "CAN_TEACH",
+      "level": "BEGINNER"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 10,
+    "fields": { "user": 2, "skill": 3, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 11,
+    "fields": {
+      "user": 7,
+      "skill": 6,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 12,
+    "fields": {
+      "user": 7,
+      "skill": 7,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 13,
+    "fields": {
+      "user": 7,
+      "skill": 4,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 14,
+    "fields": {
+      "user": 7,
+      "skill": 8,
+      "type": "CAN_TEACH",
+      "level": "INTERMEDIATE"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 15,
+    "fields": { "user": 7, "skill": 11, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 16,
+    "fields": { "user": 7, "skill": 12, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 17,
+    "fields": { "user": 7, "skill": 14, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 18,
+    "fields": {
+      "user": 8,
+      "skill": 9,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 19,
+    "fields": {
+      "user": 8,
+      "skill": 8,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 20,
+    "fields": {
+      "user": 8,
+      "skill": 10,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 21,
+    "fields": {
+      "user": 8,
+      "skill": 19,
+      "type": "CAN_TEACH",
+      "level": "INTERMEDIATE"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 22,
+    "fields": { "user": 8, "skill": 6, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 23,
+    "fields": { "user": 8, "skill": 13, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 24,
+    "fields": {
+      "user": 9,
+      "skill": 11,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 25,
+    "fields": {
+      "user": 9,
+      "skill": 12,
+      "type": "CAN_TEACH",
+      "level": "INTERMEDIATE"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 26,
+    "fields": {
+      "user": 9,
+      "skill": 4,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 27,
+    "fields": {
+      "user": 9,
+      "skill": 17,
+      "type": "CAN_TEACH",
+      "level": "INTERMEDIATE"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 28,
+    "fields": { "user": 9, "skill": 7, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 29,
+    "fields": { "user": 9, "skill": 15, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 30,
+    "fields": {
+      "user": 10,
+      "skill": 16,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 31,
+    "fields": {
+      "user": 10,
+      "skill": 9,
+      "type": "CAN_TEACH",
+      "level": "BEGINNER"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 32,
+    "fields": { "user": 10, "skill": 6, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 33,
+    "fields": { "user": 10, "skill": 7, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 34,
+    "fields": { "user": 10, "skill": 13, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 35,
+    "fields": {
+      "user": 11,
+      "skill": 13,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 36,
+    "fields": {
+      "user": 11,
+      "skill": 19,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 37,
+    "fields": { "user": 11, "skill": 8, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 38,
+    "fields": { "user": 11, "skill": 7, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 39,
+    "fields": {
+      "user": 12,
+      "skill": 14,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 40,
+    "fields": {
+      "user": 12,
+      "skill": 15,
+      "type": "CAN_TEACH",
+      "level": "INTERMEDIATE"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 41,
+    "fields": {
+      "user": 12,
+      "skill": 18,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 42,
+    "fields": { "user": 12, "skill": 12, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 43,
+    "fields": { "user": 12, "skill": 13, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 44,
+    "fields": {
+      "user": 13,
+      "skill": 20,
+      "type": "CAN_TEACH",
+      "level": "ADVANCED"
+    }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 45,
+    "fields": { "user": 13, "skill": 4, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 46,
+    "fields": { "user": 13, "skill": 11, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "skills.userskill",
+    "pk": 47,
+    "fields": { "user": 13, "skill": 19, "type": "WANT_TO_LEARN", "level": "" }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 1,
+    "fields": {
+      "learner": 2,
+      "mentor": 4,
+      "skill": 1,
+      "message": "help with hooks",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-09-05",
+      "preferred_location": "",
+      "status": "ACCEPTED",
+      "created_at": "2026-08-30T05:28:20.983Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 2,
+    "fields": {
+      "learner": 4,
+      "mentor": 2,
+      "skill": 3,
+      "message": "I want to learn the basics of dance which i practice on my daily bases to habituate myself for dance.",
+      "preferred_duration_minutes": 90,
+      "preferred_date": "2026-09-07",
+      "preferred_location": "",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-06T10:35:59.845Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 3,
+    "fields": {
+      "learner": 2,
+      "mentor": 4,
+      "skill": 2,
+      "message": "I need some guidance for my legs day.",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-09-09",
+      "preferred_location": "Vala's gym",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-09T09:17:32.916Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 4,
+    "fields": {
+      "learner": 2,
+      "mentor": 4,
+      "skill": 4,
+      "message": "Django",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-09-22",
+      "preferred_location": "",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-19T14:30:23.148Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 5,
+    "fields": {
+      "learner": 6,
+      "mentor": 2,
+      "skill": 5,
+      "message": "How to do handstand?",
+      "preferred_duration_minutes": 30,
+      "preferred_date": "2026-10-01",
+      "preferred_location": "Sports ground",
+      "status": "REJECTED",
+      "created_at": "2026-09-26T06:28:59.167Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 6,
+    "fields": {
+      "learner": 6,
+      "mentor": 2,
+      "skill": 5,
+      "message": "How to do Handstand?",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-10-02",
+      "preferred_location": "Sports club",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-26T06:30:11.911Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 7,
+    "fields": {
+      "learner": 10,
+      "mentor": 7,
+      "skill": 6,
+      "message": "Hey Yash! Building an IoT sensor web dashboard and struggling to structure React state and props flow. Would love a 45-min walkthrough.",
+      "preferred_duration_minutes": 45,
+      "preferred_date": "2026-09-23",
+      "preferred_location": "Google Meet",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:48:49.933Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 8,
+    "fields": {
+      "learner": 7,
+      "mentor": 8,
+      "skill": 8,
+      "message": "Hi Aarav, need a deep dive into Dijkstra and Bellman-Ford graph algorithms for upcoming coding rounds.",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-09-21",
+      "preferred_location": "Library Room 204",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:48:49.970Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 9,
+    "fields": {
+      "learner": 12,
+      "mentor": 9,
+      "skill": 12,
+      "message": "Hey Priya, working on an anomaly detection neural net and need help structuring PyTorch CNN training loops and loss calculation.",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-09-25",
+      "preferred_location": "Google Meet",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:48:50.012Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 10,
+    "fields": {
+      "learner": 10,
+      "mentor": 11,
+      "skill": 13,
+      "message": "Hi Ananya! Could you teach me how to create auto-layout components and a clean color token palette in Figma for my project?",
+      "preferred_duration_minutes": 45,
+      "preferred_date": "2026-09-19",
+      "preferred_location": "Design Studio Lab 3",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:48:50.053Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 11,
+    "fields": {
+      "learner": 8,
+      "mentor": 12,
+      "skill": 14,
+      "message": "Hey Dev, want to automate our test runner and server log scraping with bash pipelines and cron jobs.",
+      "preferred_duration_minutes": 45,
+      "preferred_date": "2026-09-16",
+      "preferred_location": "Discord",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:48:50.115Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 12,
+    "fields": {
+      "learner": 13,
+      "mentor": 7,
+      "skill": 4,
+      "message": "Hi Yash, I'm a mechanical student learning Python scripting for kinematic equations and data processing. Looking for guidance on OOP and modules.",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-09-29",
+      "preferred_location": "Student Central Cafe",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:49:17.189Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 13,
+    "fields": {
+      "learner": 7,
+      "mentor": 9,
+      "skill": 11,
+      "message": "Hi Priya! I'd love your help reviewing Scikit-Learn regression pipelines and cross-validation techniques for my final-year project.",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-10-01",
+      "preferred_location": "Google Meet",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:49:17.195Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 14,
+    "fields": {
+      "learner": 11,
+      "mentor": 8,
+      "skill": 8,
+      "message": "Hi Aarav, preparing for summer technical internship interviews. Can we cover Binary Trees and Breadth-First Search traversals?",
+      "preferred_duration_minutes": 45,
+      "preferred_date": "2026-10-02",
+      "preferred_location": "Indus Library 2nd Floor",
+      "status": "ACCEPTED",
+      "created_at": "2026-09-28T10:49:17.201Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 15,
+    "fields": {
+      "learner": 13,
+      "mentor": 9,
+      "skill": 11,
+      "message": "Hello Priya! Working on a robotics sensor project and need help understanding time-series classification models. Let me know if you have time this week!",
+      "preferred_duration_minutes": 45,
+      "preferred_date": "2026-10-03",
+      "preferred_location": "Google Meet",
+      "status": "PENDING",
+      "created_at": "2026-09-28T10:49:17.206Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 16,
+    "fields": {
+      "learner": 10,
+      "mentor": 7,
+      "skill": 7,
+      "message": "Hey Yash! Following up after our React session. I'm now trying to build Django REST API views with Token authentication for my IoT backend. Would love to book another session.",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-10-04",
+      "preferred_location": "Google Meet or In-Person",
+      "status": "PENDING",
+      "created_at": "2026-09-28T10:49:17.209Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 17,
+    "fields": {
+      "learner": 12,
+      "mentor": 11,
+      "skill": 13,
+      "message": "Hi Ananya! I designed a terminal security dashboard mockup and would appreciate your feedback on visual hierarchy and contrast.",
+      "preferred_duration_minutes": 30,
+      "preferred_date": "2026-10-05",
+      "preferred_location": "Design Lab",
+      "status": "PENDING",
+      "created_at": "2026-09-28T10:49:17.212Z"
+    }
+  },
+  {
+    "model": "learning.learningrequest",
+    "pk": 18,
+    "fields": {
+      "learner": 11,
+      "mentor": 9,
+      "skill": 11,
+      "message": "I would like to know more about Machine Learning",
+      "preferred_duration_minutes": 60,
+      "preferred_date": "2026-10-03",
+      "preferred_location": "Library 2nd floor Main Builiding",
+      "status": "PENDING",
+      "created_at": "2026-10-02T07:30:02.738Z"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 1,
+    "fields": {
+      "request": 1,
+      "scheduled_date": "2026-09-05",
+      "scheduled_time": "17:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Library",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 2,
+    "fields": {
+      "request": 2,
+      "scheduled_date": "2026-09-10",
+      "scheduled_time": "10:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Auditorium",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 3,
+    "fields": {
+      "request": 3,
+      "scheduled_date": "2026-09-09",
+      "scheduled_time": "07:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Vala's gym",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 4,
+    "fields": {
+      "request": 4,
+      "scheduled_date": "2026-09-22",
+      "scheduled_time": "23:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Main Building",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 5,
+    "fields": {
+      "request": 6,
+      "scheduled_date": "2026-10-02",
+      "scheduled_time": "07:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Sports club",
+      "status": "CANCELLED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 6,
+    "fields": {
+      "request": 7,
+      "scheduled_date": "2026-09-24",
+      "scheduled_time": "16:30:00",
+      "mode": "GOOGLE_MEET",
+      "location_or_link": "https://meet.google.com/cmp-tut-react",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 7,
+    "fields": {
+      "request": 8,
+      "scheduled_date": "2026-09-22",
+      "scheduled_time": "15:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Indus Central Library - Discussion Room 204",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 8,
+    "fields": {
+      "request": 9,
+      "scheduled_date": "2026-09-26",
+      "scheduled_time": "17:00:00",
+      "mode": "GOOGLE_MEET",
+      "location_or_link": "https://meet.google.com/priya-pytorch-deepdive",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 9,
+    "fields": {
+      "request": 10,
+      "scheduled_date": "2026-09-20",
+      "scheduled_time": "14:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Design Studio Lab 3 (Engineering Block B)",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 10,
+    "fields": {
+      "request": 11,
+      "scheduled_date": "2026-09-17",
+      "scheduled_time": "18:00:00",
+      "mode": "DISCORD",
+      "location_or_link": "https://discord.gg/campus-linux-lab",
+      "status": "COMPLETED"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 11,
+    "fields": {
+      "request": 12,
+      "scheduled_date": "2026-09-29",
+      "scheduled_time": "16:00:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Campus Student Central Cafe (Near Canteen)",
+      "status": "UPCOMING"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 12,
+    "fields": {
+      "request": 13,
+      "scheduled_date": "2026-10-01",
+      "scheduled_time": "17:30:00",
+      "mode": "GOOGLE_MEET",
+      "location_or_link": "https://meet.google.com/ml-review-session",
+      "status": "UPCOMING"
+    }
+  },
+  {
+    "model": "learning.session",
+    "pk": 13,
+    "fields": {
+      "request": 14,
+      "scheduled_date": "2026-10-02",
+      "scheduled_time": "15:30:00",
+      "mode": "IN_PERSON",
+      "location_or_link": "Indus Central Library - 2nd Floor Study Tables",
+      "status": "CANCELLED"
+    }
+  },
+  {
+    "model": "learning.sessionimage",
+    "pk": 1,
+    "fields": {
+      "session": 6,
+      "uploaded_by": 7,
+      "image": "session_photos/react_state_diagram.jpg",
+      "caption": "React 19 Component Hierarchy & State management diagram from our session.",
+      "created_at": "2026-09-28T10:48:49.962Z"
+    }
+  },
+  {
+    "model": "learning.sessionimage",
+    "pk": 2,
+    "fields": {
+      "session": 7,
+      "uploaded_by": 8,
+      "image": "session_photos/dijkstra_whiteboard.jpg",
+      "caption": "Whiteboard trace of Dijkstra's algorithm with priority queue relaxation steps.",
+      "created_at": "2026-09-28T10:48:50.004Z"
+    }
+  },
+  {
+    "model": "learning.sessionimage",
+    "pk": 3,
+    "fields": {
+      "session": 8,
+      "uploaded_by": 9,
+      "image": "session_photos/pytorch_cnn_loss.jpg",
+      "caption": "Convolutional Feature Map architecture and loss curve graph plotted during training.",
+      "created_at": "2026-09-28T10:48:50.045Z"
+    }
+  },
+  {
+    "model": "learning.sessionimage",
+    "pk": 4,
+    "fields": {
+      "session": 9,
+      "uploaded_by": 11,
+      "image": "session_photos/figma_ui_design_system.jpg",
+      "caption": "Figma design system board showing auto-layout button components and color tokens.",
+      "created_at": "2026-09-28T10:48:50.107Z"
+    }
+  },
+  {
+    "model": "learning.sessionimage",
+    "pk": 5,
+    "fields": {
+      "session": 10,
+      "uploaded_by": 12,
+      "image": "session_photos/linux_bash_terminal.jpg",
+      "caption": "Terminal script walkthrough for automated log parsing, awk extraction, and cron scheduling.",
+      "created_at": "2026-09-28T10:49:17.182Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 1,
+    "fields": {
+      "session": 1,
+      "stars": 5,
+      "comment": "",
+      "created_at": "2026-08-30T05:49:26.697Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 2,
+    "fields": {
+      "session": 3,
+      "stars": 4,
+      "comment": "",
+      "created_at": "2026-09-19T14:33:50.090Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 3,
+    "fields": {
+      "session": 4,
+      "stars": 5,
+      "comment": "",
+      "created_at": "2026-09-19T14:41:49.074Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 4,
+    "fields": {
+      "session": 6,
+      "stars": 5,
+      "comment": "Yash explained useState, useEffect, and component lifting so clearly! We built a working IoT telemetry widget in 45 mins. Super patient mentor.",
+      "created_at": "2026-09-28T10:48:49.966Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 5,
+    "fields": {
+      "session": 7,
+      "stars": 5,
+      "comment": "Aarav knows CP inside out. He walked me through graph edge cases and how to use min-heaps efficiently in C++ & Python. Highly recommended!",
+      "created_at": "2026-09-28T10:48:50.008Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 6,
+    "fields": {
+      "session": 8,
+      "stars": 5,
+      "comment": "Priya broke down backpropagation, tensor shapes, and convolution filters visually. Excellent code examples and explanation!",
+      "created_at": "2026-09-28T10:48:50.049Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 7,
+    "fields": {
+      "session": 9,
+      "stars": 5,
+      "comment": "Ananya is a design wizard! In 45 minutes she helped me turn an ugly UI into a sleek, accessible modern interface. 10/10 mentor.",
+      "created_at": "2026-09-28T10:48:50.111Z"
+    }
+  },
+  {
+    "model": "ratings.rating",
+    "pk": 8,
+    "fields": {
+      "session": 10,
+      "stars": 4,
+      "comment": "Great session on bash scripting, pipes, and regex. Really helped speed up my competitive programming local testing pipeline.",
+      "created_at": "2026-09-28T10:49:17.186Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 1,
+    "fields": {
+      "user": 4,
+      "type": "REQUEST_RECEIVED",
+      "message": "rahul sent you a request to teach React.",
+      "is_read": true,
+      "created_at": "2026-08-30T05:28:20.988Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "type": "REQUEST_ACCEPTED",
+      "message": "yashh.021 accepted your request for React -- scheduled for 2026-09-05.",
+      "is_read": false,
+      "created_at": "2026-08-30T05:32:57.264Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 3,
+    "fields": {
+      "user": 2,
+      "type": "SESSION_COMPLETED",
+      "message": "Your session on React is marked complete -- leave a rating for yashh.021.",
+      "is_read": false,
+      "created_at": "2026-08-30T05:47:00.183Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 4,
+    "fields": {
+      "user": 2,
+      "type": "REQUEST_RECEIVED",
+      "message": "yashh.021 sent you a request to teach Dance.",
+      "is_read": true,
+      "created_at": "2026-09-06T10:35:59.851Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 5,
+    "fields": {
+      "user": 4,
+      "type": "REQUEST_ACCEPTED",
+      "message": "rahul accepted your request for Dance -- scheduled for 2026-09-10.",
+      "is_read": false,
+      "created_at": "2026-09-09T09:05:07.283Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 6,
+    "fields": {
+      "user": 4,
+      "type": "SESSION_COMPLETED",
+      "message": "Your session on Dance is marked complete -- leave a rating for rahul.",
+      "is_read": false,
+      "created_at": "2026-09-09T09:06:40.591Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 7,
+    "fields": {
+      "user": 2,
+      "type": "MESSAGE_RECEIVED",
+      "message": "yashh.021 sent you a message.",
+      "is_read": true,
+      "created_at": "2026-09-09T09:09:24.907Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 8,
+    "fields": {
+      "user": 2,
+      "type": "MESSAGE_RECEIVED",
+      "message": "yashh.021 sent you a message.",
+      "is_read": true,
+      "created_at": "2026-09-09T09:10:19.779Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 9,
+    "fields": {
+      "user": 4,
+      "type": "MESSAGE_RECEIVED",
+      "message": "rahul sent you a message.",
+      "is_read": false,
+      "created_at": "2026-09-09T09:11:06.873Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 10,
+    "fields": {
+      "user": 4,
+      "type": "REQUEST_RECEIVED",
+      "message": "rahul sent you a request to teach Workout.",
+      "is_read": false,
+      "created_at": "2026-09-09T09:17:32.920Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 11,
+    "fields": {
+      "user": 2,
+      "type": "REQUEST_ACCEPTED",
+      "message": "yashh.021 accepted your request for Workout -- scheduled for 2026-09-09.",
+      "is_read": true,
+      "created_at": "2026-09-09T09:19:11.109Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 12,
+    "fields": {
+      "user": 4,
+      "type": "REQUEST_RECEIVED",
+      "message": "rahul sent you a request to teach Python.",
+      "is_read": true,
+      "created_at": "2026-09-19T14:30:23.154Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 13,
+    "fields": {
+      "user": 2,
+      "type": "REQUEST_ACCEPTED",
+      "message": "yashh.021 accepted your request for Python -- scheduled for 2026-09-22.",
+      "is_read": false,
+      "created_at": "2026-09-19T14:31:55.253Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 14,
+    "fields": {
+      "user": 2,
+      "type": "SESSION_COMPLETED",
+      "message": "Your session on Python is marked complete -- leave a rating for yashh.021.",
+      "is_read": true,
+      "created_at": "2026-09-19T14:32:56.987Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 15,
+    "fields": {
+      "user": 2,
+      "type": "SESSION_COMPLETED",
+      "message": "Your session on Workout is marked complete -- leave a rating for yashh.021.",
+      "is_read": true,
+      "created_at": "2026-09-19T14:33:11.245Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 16,
+    "fields": {
+      "user": 2,
+      "type": "REQUEST_RECEIVED",
+      "message": "jenny sent you a request to teach Calisthenics basic.",
+      "is_read": false,
+      "created_at": "2026-09-26T06:28:59.171Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 17,
+    "fields": {
+      "user": 6,
+      "type": "REQUEST_REJECTED",
+      "message": "rahul declined your request for Calisthenics basic.",
+      "is_read": false,
+      "created_at": "2026-09-26T06:29:25.290Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 18,
+    "fields": {
+      "user": 2,
+      "type": "REQUEST_RECEIVED",
+      "message": "jenny sent you a request to teach Calisthenics basic.",
+      "is_read": false,
+      "created_at": "2026-09-26T06:30:11.915Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 19,
+    "fields": {
+      "user": 6,
+      "type": "REQUEST_ACCEPTED",
+      "message": "rahul accepted your request for Calisthenics basic -- scheduled for 2026-10-02.",
+      "is_read": false,
+      "created_at": "2026-09-26T06:33:07.395Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 20,
+    "fields": {
+      "user": 6,
+      "type": "SESSION_CANCELLED",
+      "message": "rahul cancelled the Calisthenics basic session scheduled for 2026-10-02.",
+      "is_read": false,
+      "created_at": "2026-09-26T06:33:15.985Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 21,
+    "fields": {
+      "user": 4,
+      "type": "MESSAGE_RECEIVED",
+      "message": "jenny sent you a message.",
+      "is_read": false,
+      "created_at": "2026-09-26T09:42:58.534Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 22,
+    "fields": {
+      "user": 6,
+      "type": "MESSAGE_RECEIVED",
+      "message": "yashh.021 sent you a message.",
+      "is_read": false,
+      "created_at": "2026-09-26T10:05:14.028Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 23,
+    "fields": {
+      "user": 7,
+      "type": "REQUEST_RECEIVED",
+      "message": "Rohan Mehta sent you a learning request for Django & REST APIs.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.254Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 24,
+    "fields": {
+      "user": 7,
+      "type": "SESSION_COMPLETED",
+      "message": "Your React.js session with Rohan Mehta was marked completed.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.257Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 25,
+    "fields": {
+      "user": 7,
+      "type": "REQUEST_ACCEPTED",
+      "message": "Priya Sharma accepted your Machine Learning session request.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.259Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 26,
+    "fields": {
+      "user": 10,
+      "type": "REQUEST_ACCEPTED",
+      "message": "Yash Rana accepted your React.js session request.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.261Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 27,
+    "fields": {
+      "user": 10,
+      "type": "MESSAGE_RECEIVED",
+      "message": "New message from Ananya Verma about Figma design resources.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.263Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 28,
+    "fields": {
+      "user": 9,
+      "type": "REQUEST_RECEIVED",
+      "message": "Sneha Desai sent you a learning request for Machine Learning.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.265Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 29,
+    "fields": {
+      "user": 8,
+      "type": "SESSION_COMPLETED",
+      "message": "Yash Rana rated your Data Structures & Algorithms session 5 stars!",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.268Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 30,
+    "fields": {
+      "user": 11,
+      "type": "REQUEST_RECEIVED",
+      "message": "Dev Joshi sent you a learning request for UI/UX Design & Figma.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.270Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 31,
+    "fields": {
+      "user": 12,
+      "type": "SESSION_COMPLETED",
+      "message": "Priya Sharma uploaded a session photo for Deep Learning & PyTorch.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.272Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 32,
+    "fields": {
+      "user": 13,
+      "type": "REQUEST_ACCEPTED",
+      "message": "Yash Rana accepted your Python learning request for tomorrow.",
+      "is_read": false,
+      "created_at": "2026-09-28T10:49:17.274Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 33,
+    "fields": {
+      "user": 9,
+      "type": "REQUEST_RECEIVED",
+      "message": "ananya.verma sent you a request to teach Machine Learning.",
+      "is_read": false,
+      "created_at": "2026-10-02T07:30:02.742Z"
+    }
+  },
+  {
+    "model": "notifications.notification",
+    "pk": 34,
+    "fields": {
+      "user": 8,
+      "type": "SESSION_CANCELLED",
+      "message": "ananya.verma cancelled the Data Structures & Algorithms session scheduled for 2026-10-02.",
+      "is_read": false,
+      "created_at": "2026-10-02T07:34:31.794Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 1,
+    "fields": {
+      "sender": 4,
+      "recipient": 2,
+      "body": "Hey",
+      "is_read": true,
+      "created_at": "2026-09-09T09:09:24.903Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 2,
+    "fields": {
+      "sender": 4,
+      "recipient": 2,
+      "body": "I am very thankful that helped me with some basics of dance. I can now do some basic movements!",
+      "is_read": true,
+      "created_at": "2026-09-09T09:10:19.774Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 3,
+    "fields": {
+      "sender": 2,
+      "recipient": 4,
+      "body": "My pleasure. It was nice teaching you too!",
+      "is_read": true,
+      "created_at": "2026-09-09T09:11:06.868Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 4,
+    "fields": {
+      "sender": 6,
+      "recipient": 4,
+      "body": "hlo",
+      "is_read": true,
+      "created_at": "2026-09-26T09:42:58.520Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 5,
+    "fields": {
+      "sender": 4,
+      "recipient": 6,
+      "body": "hiiiiiiiii",
+      "is_read": true,
+      "created_at": "2026-09-26T10:05:14.021Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 6,
+    "fields": {
+      "sender": 10,
+      "recipient": 7,
+      "body": "Hey Yash! Thanks for accepting my React tutoring request. Should I have Node.js and Vite installed before our call?",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.216Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 7,
+    "fields": {
+      "sender": 7,
+      "recipient": 10,
+      "body": "Hey Rohan! Yes, having Node 20+ and a clean Vite React starter template ready will save us a lot of time. Here is the repo we'll reference: github.com/vitejs/vite",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.219Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 8,
+    "fields": {
+      "sender": 10,
+      "recipient": 7,
+      "body": "Awesome, all installed! See you at 4:30 PM on Google Meet.",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.221Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 9,
+    "fields": {
+      "sender": 7,
+      "recipient": 10,
+      "body": "Great session today! I uploaded our state diagram photo to the session card so you can review the component lifecycle whenever you need it.",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.224Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 10,
+    "fields": {
+      "sender": 10,
+      "recipient": 7,
+      "body": "Just saw the photo on the session page, it's super clear! Left a 5-star review. Also sent a new request for Django REST APIs!",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.228Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 11,
+    "fields": {
+      "sender": 7,
+      "recipient": 8,
+      "body": "Hey Aarav, are you free to discuss Dijkstra's algorithm today at the library?",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.231Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 12,
+    "fields": {
+      "sender": 8,
+      "recipient": 7,
+      "body": "Yes! I'm already in Discussion Room 204. Bring your laptop and we can whiteboard the priority queue logic on the glass board.",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.234Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 13,
+    "fields": {
+      "sender": 7,
+      "recipient": 8,
+      "body": "On my way now!",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.237Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 14,
+    "fields": {
+      "sender": 12,
+      "recipient": 9,
+      "body": "Hi Priya! Quick question before our PyTorch session: do I need a CUDA GPU or will Google Colab CPU be enough?",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.240Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 15,
+    "fields": {
+      "sender": 9,
+      "recipient": 12,
+      "body": "Free Colab T4 GPU is more than enough for the CNN models we will train! I'll share the Colab notebook link right at the start.",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.243Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 16,
+    "fields": {
+      "sender": 12,
+      "recipient": 9,
+      "body": "Perfect! Excited for the walkthrough.",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.246Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 17,
+    "fields": {
+      "sender": 10,
+      "recipient": 11,
+      "body": "Hi Ananya, what Figma plugins do you recommend for icons and color palettes?",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.249Z"
+    }
+  },
+  {
+    "model": "messaging.message",
+    "pk": 18,
+    "fields": {
+      "sender": 11,
+      "recipient": 10,
+      "body": "Definitely check out 'Lucide Icons' and 'Coolors Palette Generator'! They integrate directly into Figma canvas and make designing 10x faster.",
+      "is_read": true,
+      "created_at": "2026-09-28T10:49:17.252Z"
+    }
+  }
+]
